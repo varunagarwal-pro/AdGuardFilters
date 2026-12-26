@@ -9950,7 +9950,7 @@ fashionsnap.com#?#div[class] > div:not([class]) > div > div.OB-REACT-WRAPPER:upw
 fashionsnap.com#?##mainArticleBottom_leftUnit:upward(1)
 fashionsnap.com#?##__next  > div[class^="_"] > div[class]:has(> div > p:contains(ADVERTISING))
 rocketnews24.com,youpouch.com##div[style*="animation-name: sco-ads-fade-in;"]
-rocketnews24.com,youpouch.com#?##related-posts:has(> ul > amp-list)
+rocketnews24.com,youpouch.com###related-posts:has(> ul > amp-list)
 blog.excite.co.jp,exblog.jp#?##gpt_pc_blog_header:upward(1)
 geartics.com#?#.mt-6 > div.ads-double:upward(1)
 ita-do.com#?#.box02:has(> .ad01)
@@ -10391,6 +10391,7 @@ jocr.jp##.articleList__item:has(> div[id^="_popIn_infeed"])
 forbesjapan.com,kuruma-news.jp,veryweb.jp,kahoku.news,tsurinews.jp,moment.nikkan-gendai.com,nishi2.jp,basketball-zine.com,encount.press,otonano-shumatsu.com,otv.co.jp,tss-tv.co.jp,knb.ne.jp,dime.jp,qjweb.jp,jocr.jp,projectdesign.jp,fishingjapan.jp,bepal.net,mbs.jp,oricon.co.jp,hira2.jp,ameblo.jp,sitakke.jp,numero.jp,am-our.com,animageplus.jp,animeanime.jp,asahi.com,autocar.jp,books.j-cast.com,cafend.net,careerconnection.jp,cinemacafe.net,dailyportalz.jp,gamespark.jp,getnavi.jp,hinata.me,inside-games.jp,intojapanwaraku.com,japanese.joins.com,kanaloco.jp,matome.response.jp,mensnonno.jp,moneyforward.com,mynavi.jp,news.nifty.com,news.tv-asahi.co.jp,ryukyushimpo.jp,saitama-np.co.jp,smt.docomo.ne.jp,taishu.jp,uhb.jp,uta-net.com,yamahack.com,yukawanet.com,zigsow.jp##._popIn_infinite_page > li:has(> a[class*="_popIn_recommend_article_ad"])
 !
 rocketnews24.com##.affibox
+rocketnews24.com,youpouch.com##.ad-sticky
 rocketnews24.com,youpouch.com###div-gpt-ad-pagebottom
 rocketnews24.com,youpouch.com###div-gpt-ad-footer
 rocketnews24.com,youpouch.com###custom_html-2 div.ad300x250
